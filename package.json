@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "postinstall": "npm --prefix evoria-event-booking-app/backend install",
+    "start": "npm --prefix evoria-event-booking-app/backend start"
+  },
   "dependencies": {
     "expo": "^55.0.19"
   }
